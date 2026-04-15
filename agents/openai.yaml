@@ -1,0 +1,4 @@
+interface:
+  display_name: "Portfolio Prompt Designer"
+  short_description: "Portfolio website prompt generator."
+  default_prompt: "Use $portfolio-prompt-designer to create a high-precision portfolio website prompt from my personal direction, projects, or reference images."
